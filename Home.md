@@ -1,0 +1,5 @@
+Welcome to the leo.sc wiki!
+
+The leo.sc require quite a lot packages of dependancy, some of which might be difficult to install all together. In this case, it is wise to pre-install these packages.
+
+* Augur: https://github.com/neurorestore/Augur
