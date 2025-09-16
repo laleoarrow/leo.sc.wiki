@@ -2,11 +2,11 @@ Welcome to the `leo.sc` wiki!
 
 Just use simple command to install this packages:
 ```{R}
-pak::pkg_install("laleoarrow/leo.ukb")
+pak::pkg_install("laleoarrow/leo.sc")
 ```
 or
 ```{R}
-devtools::install_github("laleoarrow/leo.ukb")
+devtools::install_github("laleoarrow/leo.sc")
 ```
 
 However, the `leo.sc` require quite a lot packages of dependancy, some of which might be difficult to install all together. In this case, it is wise to pre-install these packages.
